@@ -1579,7 +1579,7 @@ function renderHome() {
   hero.append(h("div", { class: "hi" }, greeting() + ", Ebru"));
   hero.append(h("p", { class: "hsub" }, "What do you feel like today? Pick anything. A little every day is enough."));
   const st = streak();
-  hero.append(h("div", { class: "hstats" }, '<span>' + MI.flame + "<b>" + st + "</b> day streak</span>"<span>' + MI.cards + "<b>" + bankList().length + "</b> words saved</span>"));
+  hero.append(h("div", { class: "hstats" }, '<span>' + MI.flame + "<b>" + st + "</b> day streak</span><span>" + MI.cards + "<b>" + bankList().length + "</b> words saved</span>"));
   app.append(hero);
   app.append(h("section", { class: "quote rise" }, '<span class="qmark" aria-hidden="true">“</span><div class="qbody"><div class="qlabel">Today’s motivation</div><p class="qen">' + esc(tq[0]) + '</p><p class="qtr"><span>Türkçesi</span>' + esc(tq[1]) + "</p></div>"));
 
