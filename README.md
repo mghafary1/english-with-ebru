@@ -1,8 +1,8 @@
 # English with Ebru
 
-A 2-week B1 English self-study course: daily lessons with audio, speaking practice with the microphone, auto-checked exercises, a grammar checker for writing, flashcards, mistakes, notes and progress.
+An English practice playground (B1–B2) to use next to classes: short stories with audio and tap-to-translate, YouTube videos with questions, speaking practice (shadowing, one-minute topics, role-plays), a personal word bank with review, a grammar book and 8 word games.
 
 - Live site: https://mghafary1.github.io/english-with-ebru/
 - Progress is saved in the browser, and to the learner's account when logged in (Supabase, set in `config.js`).
-- Writing is checked by [LanguageTool](https://languagetool.org) after the learner presses Submit.
+- Videos are embedded from YouTube channels for English learners.
 - `vendor/supabase.js` is the Supabase JS client (MIT license), version 2.117.2.
